@@ -10,7 +10,7 @@ section: Plugins
 ---
 END_METADATA -->
 
-# Extra functionalities and customizations for Vipps Checkout
+# Extra functionalities and customizations
 
 :::warning[Checkout – important update]
 

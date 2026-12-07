@@ -1,9 +1,9 @@
 <!-- START_METADATA
 ---
-title: Adobe Commerce / Magento Changelog
+title: Checkout Module for Adobe Commerce / Magento Changelog
 sidebar_position: 100
 sidebar_label: Changelog
-description: All notable changes to the Adobe Commerce / Magento plugin will be documented in this file.
+description: All notable changes to the Checkout Module for Adobe Commerce / Magento will be documented in this file.
 pagination_next: null
 pagination_prev: null
 section: Plugins

@@ -1,6 +1,6 @@
 <!-- START_METADATA
 ---
-title: Vipps Checkout Module for Adobe Commerce / Magento
+title: Checkout Module for Adobe Commerce / Magento
 sidebar_position: 1
 description: Checkout Module for Adobe Commerce allows customers to choose Vipps, VISA or MasterCard as a payment method directly in the checkout.
 pagination_next: null
@@ -13,7 +13,7 @@ END_METADATA -->
 
 ![Support and development by bluemint](./docs/images/bluemint.svg)
 
-*This plugin is built and maintained by [bluemint](https://www.bluemint.no/) and is hosted on [GitHub](https://github.com/vippsas/vipps-magento).
+*This plugin is built and maintained by [bluemint](https://www.bluemint.no/) and is hosted on [GitHub](https://github.com/vippsas/vipps-checkout-magento).
 For support, email us at [vipps@bluemint.dev](mailto:vipps@bluemint.dev)*.
 
 <!-- START_COMMENT -->
